@@ -1,0 +1,16 @@
+{
+  "apiKey": "hch-v3-vay62kywophrz91w78rchdsrrhgik3i9olwpt2l0axealda22q0qggqrra8bg5tl",
+  "workspace": "hermes",
+  "peerName": "Murti",
+  "hosts": {
+    "hermes": {
+      "aiPeer": "hermes",
+      "recallMode": "hybrid",
+      "sessionStrategy": "per-directory",
+      "saveMessages": true,
+      "dialecticDepth": 2,
+      "dialecticReasoningLevel": "low",
+      "dialecticMaxChars": 600
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "autonomous-ai-agents/hermes-agent": {
+    "archived_at": null,
+    "created_at": "2026-05-08T19:20:25.540830+00:00",
+    "created_by": null,
+    "last_patched_at": null,
+    "last_used_at": "2026-05-10T15:32:33.806665+00:00",
+    "last_viewed_at": "2026-05-10T15:32:33.799515+00:00",
+    "patch_count": 0,
+    "pinned": false,
+    "state": "active",
+    "use_count": 6,
+    "view_count": 6
+  },
+  "ores-display": {
+    "archived_at": null,
+    "created_at": "2026-05-10T15:57:42.804146+00:00",
+    "created_by": "agent",
+    "last_patched_at": "2026-05-10T18:32:26.035115+00:00",
+    "last_used_at": "2026-05-10T18:32:15.024689+00:00",
+    "last_viewed_at": "2026-05-10T18:32:15.015269+00:00",
+    "patch_count": 11,
+    "pinned": false,
+    "state": "active",
+    "use_count": 11,
+    "view_count": 11
+  },
+  "ores-display-expert": {
+    "archived_at": null,
+    "created_at": "2026-05-08T16:02:32.360679+00:00",
+    "created_by": "agent",
+    "last_patched_at": "2026-05-10T15:47:11.599561+00:00",
+    "last_used_at": "2026-05-10T17:32:06.253774+00:00",
+    "last_viewed_at": "2026-05-10T17:32:06.245875+00:00",
+    "patch_count": 42,
+    "pinned": false,
+    "state": "active",
+    "use_count": 35,
+    "view_count": 35
+  },
+  "ores-excel-araclari": {
+    "archived_at": null,
+    "created_at": "2026-05-09T14:33:36.192088+00:00",
+    "created_by": null,
+    "last_patched_at": "2026-05-12T15:04:56.153383+00:00",
+    "last_used_at": "2026-05-12T15:04:26.290000+00:00",
+    "last_viewed_at": "2026-05-12T15:04:26.281907+00:00",
+    "patch_count": 10,
+    "pinned": false,
+    "state": "active",
+    "use_count": 11,
+    "view_count": 11
+  },
+  "ores-pdf-bom-analyst": {
+    "archived_at": null,
+    "created_at": "2026-05-10T16:06:56.940031+00:00",
+    "created_by": null,
+    "last_patched_at": "2026-05-12T15:02:46.394831+00:00",
+    "last_used_at": "2026-05-12T15:02:04.539748+00:00",
+    "last_viewed_at": "2026-05-12T15:02:04.528589+00:00",
+    "patch_count": 9,
+    "pinned": false,
+    "state": "active",
+    "use_count": 6,
+    "view_count": 6
+  },
+  "ores-sorgu-rehberi": {
+    "archived_at": null,
+    "created_at": "2026-05-10T11:31:42.660692+00:00",
+    "created_by": null,
+    "last_patched_at": "2026-05-10T11:32:55.650322+00:00",
+    "last_used_at": "2026-05-10T13:26:37.644536+00:00",
+    "last_viewed_at": "2026-05-10T13:26:37.625215+00:00",
+    "patch_count": 1,
+    "pinned": false,
+    "state": "active",
+    "use_count": 3,
+    "view_count": 3
+  },
+  "productivity/ores-display-expert": {
+    "archived_at": null,
+    "created_at": "2026-05-08T18:42:03.985123+00:00",
+    "created_by": null,
+    "last_patched_at": null,
+    "last_used_at": "2026-05-08T18:42:08.975439+00:00",
+    "last_viewed_at": "2026-05-08T18:42:08.968111+00:00",
+    "patch_count": 0,
+    "pinned": false,
+    "state": "active",
+    "use_count": 2,
+    "view_count": 2
+  }
+}
